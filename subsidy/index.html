@@ -225,7 +225,7 @@ p{margin:0}
 .tb{width:100%;border-collapse:collapse;font-size:.92rem}
 .tb th,.tb td{padding:12px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400;vertical-align:top}
 .tb thead th{font-size:.76rem;color:var(--muted);font-weight:700;border-bottom:1px solid var(--ink)}
-.tb .nn{text-align:right;white-space:nowrap;width:4.8em;font-variant-numeric:tabular-nums}
+.tb .nn{text-align:right;white-space:nowrap;width:6.4em;font-variant-numeric:tabular-nums}
 .tb td.af{font-weight:900;color:var(--o)}
 .tb tr.sum td{font-weight:900;border-bottom:0;border-top:1px solid var(--ink)}
 .tb.kv th{width:8.5em;color:var(--muted);font-weight:700;font-size:.86rem;padding-right:16px}
@@ -407,6 +407,13 @@ p{margin:0}
 .lg .o-row.total{border-bottom:0;font-weight:900;align-items:baseline}
 .lg .o-row.total b{font-size:1.6rem;color:var(--o)}
 @media (max-width:760px){.lg .three,.lg .grid2,.lg .rel-cards,.lg .checks{grid-template-columns:1fr}.lg .t-item + .t-item{border-left:0;padding-left:0}.lg .t-grid{display:grid;grid-template-columns:1fr}}
+
+.lpl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:clamp(28px,4vw,48px)}
+.lpl h3{font-size:1rem;font-weight:900;margin:0 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink);min-height:2.4em}
+.lpl ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.lpl li{padding:9px 0;border-bottom:1px solid var(--line)}
+@media (max-width:860px){.lpl{grid-template-columns:repeat(2,minmax(0,1fr))}.lpl h3{min-height:0}}
+@media (max-width:520px){.lpl{grid-template-columns:1fr}}
 </style></head><body><header class="hd"><div class="w"><a class="logo" href="/" aria-label="株式会社シクミ ホーム"><svg width="26" height="26" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M 152 28 L 69 28 A 46.5 46.5 0 0 0 69 121 L 115 121"/><path d="M 79 75 L 132 75 A 47 47 0 0 1 132 169 L 49 169"/></g></svg><span>SHIKUMI</span></a><nav class="nav" aria-label="メイン"><a href="/service/" aria-current="page">サービス</a><a href="/cases/">導入事例</a><a href="/company/">会社概要</a><a href="/news/">お知らせ</a></nav><div class="hr"><a class="btn btn-fill" href="/contact/">お問い合わせ</a><button type="button" class="mb" id="mb" aria-expanded="false">MENU</button></div></div><div class="mn"><a href="/service/">サービス</a><a href="/cases/">導入事例</a><a href="/company/">会社概要</a><a href="/news/">お知らせ</a><a href="/contact/">お問い合わせ</a></div></header><main><section class="ph s"><div class="bgp"><img src="/assets/sub.jpg" alt=""></div><div class="w"><p class="crumb"><a href="/">ホーム</a>　›　AI研修に使える助成金</p><h1 style="font-size:clamp(1.6rem,3.6vw,2.6rem)">AI研修に使える助成金<wbr/>——実質負担を1/4以下にする方法</h1><p class="lead">社員にAI研修を受けさせたいが、費用がネックになっている——その場合に必ず確認すべきなのが、厚生労働省の<b>人材開発支援助成金「事業展開等リスキリング支援コース」</b>です。このページでは、いくら戻るのかを試算できるシミュレーターと、申請の流れ・注意点をまとめました。</p></div></section><section class="lg" style="padding-top:0"><div class="w"><p class="meta-line">更新日 2026-09-06 ／ 株式会社シクミ</p></div></section><section class="lg"><div class="w"><div class="conclusion">
 
 <p><b>結論:</b> AI研修に使える助成金は、実務上ほぼ「人材開発支援助成金（事業展開等リスキリング支援コース）」の一択です。中小企業なら<b>経費助成75%＋賃金助成1,000円/時</b>。ただしこのコースは<b>2026年度（令和8年度）が最終年度</b>で、令和9年度以降の継続は未定。訓練開始の<b>1ヶ月前まで</b>に計画届の提出が必要なため、検討は早いほど有利です。</p>
@@ -471,9 +478,9 @@ p{margin:0}
 </ul>
 <section class="cta-mid">
 
-<p class="cta-mid-line">自社の研修が助成金の対象になるか、無料診断であわせて確認できます。</p>
-<div class="cta"><a class="btn btn-fill" href="/contact/">無料簡易診断を申し込む</a></div>
-<p class="hero-meta">オンライン・約2時間・無料／診断だけのご利用も歓迎／駐在型のため同時にご支援できる社数には限りがあります</p>
+<p class="cta-mid-line">自社の研修が助成金の対象になるか、無料相談であわせて確認できます。</p>
+<div class="cta"><a class="btn btn-fill" href="/contact/">無料で相談する</a></div>
+<p class="hero-meta">オンライン・無料／相談だけのご利用も歓迎です</p>
 </section>
 <p>研修の詳細は <a href="/service/training/">法人向けAI研修のページ</a> をご覧ください。</p>
 </div></section><section class="lg"><div class="w">
@@ -488,7 +495,7 @@ p{margin:0}
 <tr><td>中小企業省力化投資補助金</td><td>人手不足解消のための省力化投資</td><td>カタログ型で使いやすい</td></tr>
 </tbody>
 </table></div>
-<p>どの制度が使えるかは事業内容・投資内容によります。無料簡易診断の際に、活用できそうな制度もあわせてご案内しています。</p>
+<p>どの制度が使えるかは事業内容・投資内容によります。無料相談の際に、活用できそうな制度もあわせてご案内しています。</p>
 </div></section><section class="lg"><div class="w">
 
 <h2>よくあるご質問</h2>
